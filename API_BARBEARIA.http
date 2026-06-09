@@ -1,0 +1,104 @@
+### GET todos os agendamentos
+GET http://localhost:5000/api/agendamentos
+Accept: application/json
+
+### GET agendamento por ID
+GET http://localhost:5000/api/agendamentos/1
+Accept: application/json
+
+### POST novo agendamento
+POST http://localhost:5000/api/agendamentos
+Content-Type: application/json
+
+{
+  "cliente": "Carlos Silva",
+  "servico": "Corte Degradê",
+  "data": "2026-06-10",
+  "horario": "09:00",
+  "observacao": "Prefere tesoura"
+}
+
+### PUT atualizar agendamento
+PUT http://localhost:5000/api/agendamentos/1
+Content-Type: application/json
+
+{
+  "cliente": "Carlos Silva",
+  "servico": "Corte Social",
+  "data": "2026-06-11",
+  "horario": "10:00",
+  "observacao": "Cliente VIP"
+}
+
+### DELETE agendamento
+DELETE http://localhost:5000/api/agendamentos/1
+
+
+
+### GET todos os produtos
+GET http://localhost:5000/api/produtos
+Accept: application/json
+
+### GET produto por ID
+GET http://localhost:5000/api/produtos/1
+Accept: application/json
+
+### POST novo produto
+POST http://localhost:5000/api/produtos
+Content-Type: application/json
+
+{
+  "nome": "Corte Degradê",
+  "descricao": "Degradê progressivo nas laterais com finalização no topo",
+  "preco": 45.00
+}
+
+### PUT atualizar produto
+PUT http://localhost:5000/api/produtos/1
+Content-Type: application/json
+
+{
+  "nome": "Corte Degradê Premium",
+  "descricao": "Degradê progressivo com acabamento refinado",
+  "preco": 55.00
+}
+
+### DELETE produto
+DELETE http://localhost:5000/api/produtos/1
+
+
+
+### GET todas as despesas
+GET http://localhost:5000/api/despesas
+Accept: application/json
+
+### GET despesa por ID
+GET http://localhost:5000/api/despesas/1
+Accept: application/json
+
+### POST nova despesa
+POST http://localhost:5000/api/despesas
+Content-Type: application/json
+
+{
+  "descricao": "Aluguel do espaço",
+  "valor": 1500.00
+}
+
+### PUT atualizar despesa
+PUT http://localhost:5000/api/despesas/1
+Content-Type: application/json
+
+{
+  "descricao": "Aluguel do espaço (reajuste)",
+  "valor": 1650.00
+}
+
+### DELETE despesa
+DELETE http://localhost:5000/api/despesas/1
+
+
+
+### GET resumo financeiro
+GET http://localhost:5000/api/financeiro
+Accept: application/json
